@@ -3,7 +3,7 @@ const mongoose = require("mongoose")
 const dotenv = require("dotenv")
 dotenv.config()
 //create an instance for object of express
-const app = express()
+const app =      express()
 //to use express data in json formation format
 app.use(express.json())
 //to establish the mongo db connection
